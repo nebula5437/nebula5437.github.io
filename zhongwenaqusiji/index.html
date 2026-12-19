@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文a区四季_中文a区四季品牌指南_四季生活美学</title>
+<meta name="description" content="中文a区四季品牌官方网站，专注四季生活美学与季节限定体验，提供春茶、夏露、秋宴、冬藏四时产品与内容，分享四季生活方式与会员服务。">
+<meta name="keywords" content="中文a区四季,四季生活美学,季节限定,四季品牌社区">
+<meta name="theme-color" content="#2f5d62">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.zhonga-siji.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "中文a区四季",
+  "url": "https://www.zhonga-siji.com/",
+  "description": "中文a区四季品牌官方网站，围绕春、夏、秋、冬四季打造季节限定产品与生活美学内容社区。",
+  "slogan": "循四季之序，过有节奏的生活",
+  "foundingDate": "2016-03-01",
+  "areaServed": "CN",
+  "sameAs": ["https://www.zhonga-siji.com/about"]
+}
+</script>
+<style>
+  :root{
+    --ink:#1f2d33;
+    --ink-soft:#42575f;
+    --pine:#2f5d62;
+    --pine-deep:#1d4045;
+    --amber:#c9772f;
+    --amber-soft:#e9b57a;
+    --mist:#eef2f0;
+    --paper:#f7f8f5;
+    --line:#d6ded9;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(31,45,51,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+  p{margin:0 0 1em;}
+  ul{margin:0;padding:0;list-style:none;}
+  .wrap{width:min(1160px,92%);margin:0 auto;}
+  .btn{
+    display:inline-block;padding:.7em 1.5em;border-radius:999px;
+    border:1px solid transparent;font-size:.95rem;cursor:pointer;
+    transition:background .25s,color .25s,transform .25s,box-shadow .25s;
+  }
+  .btn-primary{background:var(--pine);color:#fff;}
+  .btn-primary:hover{background:var(--pine-deep);transform:translateY(-2px);box-shadow:var(--shadow);}
+  .btn-ghost{background:transparent;border-color:var(--pine);color:var(--pine);}
+  .btn-ghost:hover{background:var(--pine);color:#fff;}
+  :focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px;}
+
+  /* 顶部导航 */
+  header.site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(247,248,245,.93);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+  .logo{
+    font-size:1.28rem;font-weight:800;letter-spacing:.04em;color:var(--pine-deep);
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo .dot{
+    width:14px;height:14px;border-radius:50%;
+    background:linear-gradient(135deg,var(--amber),var(--pine));
+    display:inline-block;
+  }
+  .nav-links{display:flex;gap:1.4rem;align-items:center;}
+  .nav-links a{
+    font-size:.94rem;color:var(--ink-soft);padding:.3rem 0;
+    border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus{color:var(--pine-deep);border-color:var(--amber);}
+  .nav-tools{display:flex;align-items:center;gap:.7rem;}
+  .search-box{
+    display:flex;align-items:center;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.2rem .3rem .2rem .9rem;
+  }
+  .search-box input{
+    border:0;outline:none;background:transparent;width:130px;font-size:.88rem;color:var(--ink);
+    font-family:inherit;
+  }
+  .search-box button{
+    border:0;background:var(--pine);color:#fff;border-radius:999px;
+    padding:.35rem .85rem;font-size:.82rem;cursor:pointer;transition:background .2s;
+  }
+  .search-box button:hover{background:var(--pine-deep);}
+  .menu-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:8px;
+    padding:.4rem .6rem;font-size:1.1rem;color:var(--pine-deep);cursor:pointer;
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(120deg,#1d4045 0%,#2f5d62 55%,#3c7a6e 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(233,181,122,.35),transparent 46%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;display:grid;gap:2.4rem;
+    grid-template-columns:1.15fr .85fr;align-items:center;
+    padding:4.6rem 0;
+  }
+  .hero h1{font-size:clamp(1.9rem,4.2vw,3rem);font-weight:800;letter-spacing:.02em;}
+  .hero h1 span{color:var(--amber-soft);}
+  .hero p.lead{font-size:1.03rem;color:#dfe9e4;max-width:34em;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+  .hero-actions .btn-ghost{border-color:#bcd6cc;color:#eaf3ee;}
+  .hero-actions .btn-ghost:hover{background:#eaf3ee;color:var(--pine-deep);}
+  .hero-figure{
+    border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.28);
+    border:1px solid rgba(255,255,255,.18);
+  }
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+  .hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap;}
+  .hero-stats div strong{display:block;font-size:1.45rem;color:var(--amber-soft);}
+  .hero-stats div span{font-size:.82rem;color:#c8dad2;letter-spacing:.06em;}
+
+  /* 通用 section */
+  section{padding:3.8rem 0;}
+  .sec-head{max-width:44em;margin-bottom:2rem;}
+  .sec-head .kicker{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--amber);
+    font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--pine-deep);}
+  .sec-head p{color:var(--ink-soft);font-size:.98rem;}
+
+  /* 四季特色卡片 */
+  .season-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(4,1fr);}
+  .season-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem 1.3rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+  }
+  .season-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--amber-soft);}
+  .season-card .tag{
+    font-size:.74rem;letter-spacing:.16em;font-weight:700;color:#fff;
+    background:var(--pine);border-radius:999px;padding:.18em .8em;display:inline-block;margin-bottom:.8rem;
+  }
+  .season-card:nth-child(2) .tag{background:#3c7a6e;}
+  .season-card:nth-child(3) .tag{background:var(--amber);}
+  .season-card:nth-child(4) .tag{background:#6b7f8a;}
+  .season-card h3{font-size:1.12rem;color:var(--pine-deep);}
+  .season-card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:0;}
+
+  /* 品牌故事 */
+  .story{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.6rem;align-items:center;}
+  .story-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .story-img img{aspect-ratio:5/4;object-fit:cover;}
+  .story-text h2{color:var(--pine-deep);font-size:clamp(1.4rem,2.6vw,1.9rem);}
+  .story-text p{color:var(--ink-soft);}
+  .story-list{display:grid;gap:.7rem;margin-top:1.2rem;}
+  .story-list li{
+    display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-soft);
+  }
+  .story-list li::before{content:"◆";color:var(--amber);font-size:.7rem;line-height:1.9;}
+
+  /* 产品筛选 */
+  .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.42em 1.1em;font-size:.86rem;cursor:pointer;
+    transition:all .22s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--pine);color:var(--pine-deep);}
+  .chip.active{background:var(--pine);border-color:var(--pine);color:#fff;}
+  .product-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr);}
+  .product-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+  }
+  .product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .product-card figure{margin:0;overflow:hidden;}
+  .product-card img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s;}
+  .product-card:hover img{transform:scale(1.05);}
+  .product-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+  .product-body .season-label{font-size:.74rem;letter-spacing:.12em;color:var(--amber);font-weight:700;}
+  .product-body h3{font-size:1.06rem;margin:.35rem 0 .45rem;color:var(--pine-deep);}
+  .product-body p{font-size:.87rem;color:var(--ink-soft);flex:1;margin-bottom:.9rem;}
+  .card-actions{display:flex;gap:.5rem;flex-wrap:wrap;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    font-size:.8rem;padding:.34em .9em;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+    transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+  }
+  .mini-btn:hover{border-color:var(--amber);color:var(--amber);}
+  .mini-btn.liked{background:#fdf1e5;border-color:var(--amber);color:var(--amber);}
+  .mini-btn.saved{background:var(--pine);border-color:var(--pine);color:#fff;}
+  .empty-note{color:var(--ink-soft);font-size:.9rem;padding:1rem 0;display:none;}
+
+  /* 数据资讯 */
+  .news-band{background:var(--mist);}
+  .news-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr);}
+  .news-card{
+    background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+    transition:border-color .25s,transform .25s;
+  }
+  .news-card:hover{border-color:var(--amber-soft);transform:translateY(-4px);}
+  .news-card time{font-size:.76rem;color:var(--amber);letter-spacing:.08em;font-weight:700;}
+  .news-card h3{font-size:1.02rem;margin:.5rem 0 .4rem;color:var(--pine-deep);}
+  .news-card p{font-size:.87rem;color:var(--ink-soft);margin:0;}
+
+  /* 会员权益 + FAQ 双栏 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start;}
+  .member-box{
+    background:linear-gradient(150deg,var(--pine-deep),var(--pine));
+    color:#eaf3ee;border-radius:var(--radius);padding:2rem 1.8rem;box-shadow:var(--shadow);
+  }
+  .member-box h2{color:#fff;font-size:1.4rem;}
+  .member-box p{color:#cfe0d8;font-size:.92rem;}
+  .member-box ul{display:grid;gap:.75rem;margin:1.2rem 0 1.6rem;}
+  .member-box li{font-size:.9rem;display:flex;gap:.55rem;color:#e2eee8;}
+  .member-box li::before{content:"✓";color:var(--amber-soft);font-weight:700;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;
+    font-size:.98rem;color:var(--pine-deep);font-weight:600;padding:1rem 1.8rem 1rem 0;
+    cursor:pointer;position:relative;
+  }
+  .faq-q::after{
+    content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+    color:var(--amber);font-size:1.25rem;transition:transform .25s;font-weight:400;
+  }
+  .faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+  .faq-a p{font-size:.89rem;color:var(--ink-soft);padding-bottom:1rem;margin:0;}
+
+  /* 评论 */
+  .comment-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.4rem;}
+  .comment-list{display:grid;gap:1rem;}
+  .comment{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  }
+  .comment-head-row{display:flex;justify-content:space-between;gap:1rem;font-size:.8rem;color:var(--ink-soft);margin-bottom:.4rem;}
+  .comment-head-row strong{color:var(--pine-deep);font-size:.9rem;}
+  .comment p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* 页脚 */
+  footer.site-foot{
+    background:var(--pine-deep);color:#cfe0d8;padding:3rem 0 1.6rem;font-size:.88rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem;}
+  .foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+  .foot-grid ul li{margin-bottom:.5rem;color:#a9c4ba;}
+  .foot-grid a:hover{color:var(--amber-soft);}
+  .foot-brand .logo{color:#fff;margin-bottom:.7rem;}
+  .foot-brand p{color:#a9c4ba;font-size:.85rem;max-width:26em;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8aa89d;font-size:.8rem;
+  }
+
+  /* Toast & 弹窗 */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--pine-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(15,28,32,.55);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:150;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:480px;width:100%;
+    padding:1.8rem;box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+  }
+  .modal h3{color:var(--pine-deep);font-size:1.18rem;}
+  .modal p{font-size:.9rem;color:var(--ink-soft);}
+  .modal-close{
+    position:absolute;top:.7rem;right:.9rem;border:0;background:none;font-size:1.3rem;
+    color:var(--ink-soft);cursor:pointer;line-height:1;
+  }
+  .modal-close:hover{color:var(--amber);}
+  .modal input,.modal select{
+    width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;
+    font-family:inherit;font-size:.9rem;margin-bottom:.8rem;color:var(--ink);
+  }
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+    background:var(--pine);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    opacity:0;pointer-events:none;transition:all .3s;box-shadow:var(--shadow);z-index:120;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--amber);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:3.4rem 0;}
+    .hero-figure{max-width:520px;}
+    .season-grid{grid-template-columns:repeat(2,1fr);}
+    .product-grid,.news-grid{grid-template-columns:repeat(2,1fr);}
+    .story{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;background:var(--paper);
+      flex-direction:column;align-items:flex-start;gap:0;padding:.5rem 0 1rem;
+      border-bottom:1px solid var(--line);display:none;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{width:100%;padding:.75rem 4%;border-bottom:1px solid var(--line);}
+    .menu-toggle{display:block;}
+    .search-box input{width:96px;}
+    .season-grid,.product-grid,.news-grid,.split{grid-template-columns:1fr;}
+    .hero-stats{gap:1.4rem;}
+    section{padding:2.8rem 0;}
+  }
+  @media (max-width:420px){
+    .search-box{display:none;}
+    .hero-stats div strong{font-size:1.2rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>中文a区四季</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#seasons">四季专栏</a>
+      <a href="#story">品牌故事</a>
+      <a href="#products">季节好物</a>
+      <a href="#news">四季资讯</a>
+      <a href="#member">会员权益</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="siteSearch" style="position:absolute;left:-9999px;">搜索四季内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索四季好物…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">中文a区四季：<span>循四季之序</span>，过有节奏的生活</h1>
+        <p class="lead">中文a区四季以春生、夏长、秋收、冬藏为线索，把节令风物、生活器物与内容社区编织在一起。我们相信，好生活不是赶时间，而是跟着季节慢半拍。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">浏览季节好物</a>
+          <a href="#story" class="btn btn-ghost">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>四季主题栏目</span></div>
+          <div><strong>120+</strong><span>季节限定选品</span></div>
+          <div><strong>9年</strong><span>持续记录四季</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="中文a区四季品牌的自然林间场景，象征四季更迭的绿色森林">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 四季专栏 -->
+  <section id="seasons" aria-labelledby="seasonsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Four Seasons</span>
+        <h2 id="seasonsTitle">中文a区四季的四个基本栏目</h2>
+        <p>每一季都有专属的物候、味道与心情。中文a区四季把一年拆成四段可以慢慢过的时光，为春、夏、秋、冬分别建立内容与选品体系，让季节有迹可循。</p>
+      </div>
+      <div class="season-grid">
+        <article class="season-card">
+          <span class="tag">春 · 生</span>
+          <h3>春茶与新绿</h3>
+          <p>三月到五月，中文a区四季关注头采春茶、野菜与时令花事，用清爽的气味和轻盈的器物迎接一年之始。</p>
+        </article>
+        <article class="season-card">
+          <span class="tag">夏 · 长</span>
+          <h3>夏露与长昼</h3>
+          <p>六月到八月，主打冷萃、香氛喷雾与透气织物。中文a区四季记录长昼里的纳凉方式，把炎热过得松弛。</p>
+        </article>
+        <article class="season-card">
+          <span class="tag">秋 · 收</span>
+          <h3>秋宴与收获</h3>
+          <p>九月到十一月，围绕果物、陶器与家宴展开。中文a区四季相信，秋天的丰盛值得被认真摆上餐桌。</p>
+        </article>
+        <article class="season-card">
+          <span class="tag">冬 · 藏</span>
+          <h3>冬藏与暖意</h3>
+          <p>十二月到二月，聚焦围炉、热饮与羊毛织物。中文a区四季陪你收拢一年，把温度留在日常里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap story">
+      <figure class="story-img">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="中文a区四季品牌工作室的窗边桌面，摆放着季节相关的器物与植物">
+      </figure>
+      <div class="story-text">
+        <span class="kicker" style="color:var(--amber);font-size:.78rem;letter-spacing:.22em;font-weight:700;">品牌故事</span>
+        <h2 id="storyTitle">从一本四季手账，到中文a区四季社区</h2>
+        <p>2016 年，中文a区四季从一本记录物候的手账开始。最初只是几位编辑把每个月的花、果、茶与天气写下来，后来读者开始寄来自己的四季笔记，社区便这样长了出来。</p>
+        <p>我们坚持三件事：只做当季的内容，只选耐用的器物，只推荐自己会用的东西。中文a区四季不追逐短促的流行，而是沿着季节的节奏，把值得留下的生活经验整理成可复用的指南。</p>
+        <ul class="story-list">
+          <li>内容团队按节气更新，每季发布一份季节生活指南。</li>
+          <li>选品团队走访产地，优先选择小批量与可持续工艺。</li>
+          <li>社区读者共同记录四季，每月精选笔记入册。</li>
+          <li>所有推荐均标注适用季节与使用场景，减少冲动选择。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 季节好物 + 筛选 -->
+  <section id="products" aria-labelledby="productsTitle" style="background:var(--mist);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Seasonal Picks</span>
+        <h2 id="productsTitle">中文a区四季 · 季节好物精选</h2>
+        <p>按季节筛选，找到此刻最适合的器物与风味。以下为中文a区四季当季主推，所有价格与库存为页面展示示例。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="按季节筛选">
+        <button class="chip active" data-season="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-season="spring" role="tab" aria-selected="false">春</button>
+        <button class="chip" data-season="summer" role="tab" aria-selected="false">夏</button>
+        <button class="chip" data-season="autumn" role="tab" aria-selected="false">秋</button>
+        <button class="chip" data-season="winter" role="tab" aria-selected="false">冬</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-season="spring" data-title="春山头采绿茶">
+          <figure><img src="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=700&q=70" alt="中文a区四季春季好物春山头采绿茶，玻璃杯中舒展的嫩绿茶叶"></figure>
+          <div class="product-body">
+            <span class="season-label">春 · 生</span>
+            <h3>春山头采绿茶</h3>
+            <p>明前采摘，豆香清冽，适合清晨独饮。中文a区四季与山地小茶园合作，每季限量三百份。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">36</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-season="summer" data-title="夏夜冷萃壶">
+          <figure><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=70" alt="中文a区四季夏季好物夏夜冷萃壶，装冰咖啡的透明玻璃壶"></figure>
+          <div class="product-body">
+            <span class="season-label">夏 · 长</span>
+            <h3>夏夜冷萃壶</h3>
+            <p>细口玻璃与不锈钢滤网组合，八小时低温萃取。中文a区四季推荐搭配浅烘豆，冰镇后更清澈。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">52</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-season="autumn" data-title="秋实粗陶餐盘">
+          <figure><img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=700&q=70" alt="中文a区四季秋季好物秋实粗陶餐盘，盛放果物的手工陶器"></figure>
+          <div class="product-body">
+            <span class="season-label">秋 · 收</span>
+            <h3>秋实粗陶餐盘</h3>
+            <p>手工拉坯，釉色随窑温微变。适合摆果物、坚果与家宴冷盘，是中文a区四季秋季餐桌的常驻角色。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">41</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-season="winter" data-title="冬藏羊毛披肩">
+          <figure><img src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=700&q=70" alt="中文a区四季冬季好物冬藏羊毛披肩，搭在木椅上的暖色织物"></figure>
+          <div class="product-body">
+            <span class="season-label">冬 · 藏</span>
+            <h3>冬藏羊毛披肩</h3>
+            <p>细支羊毛混纺，轻薄却保暖。中文a区四季建议在围炉夜读时披上，颜色取自冬日山雾。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">67</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-season="spring" data-title="惊蛰花事香薰">
+          <figure><img src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=700&q=70" alt="中文a区四季春季好物惊蛰花事香薰，桌面上的香薰瓶与花枝"></figure>
+          <div class="product-body">
+            <span class="season-label">春 · 生</span>
+            <h3>惊蛰花事香薰</h3>
+            <p>白花与青草的前调，像是推开三月窗户的味道。中文a区四季春季限定，适合书房与玄关。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">28</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-season="summer" data-title="长昼棉麻衬衫">
+          <figure><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=70" alt="中文a区四季夏季好物长昼棉麻衬衫，挂在衣架上的浅色上衣"></figure>
+          <div class="product-body">
+            <span class="season-label">夏 · 长</span>
+            <h3>长昼棉麻衬衫</h3>
+            <p>透气棉麻，宽松剪裁。中文a区四季夏季衣橱的基础件，从清晨穿到傍晚都不显局促。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">33</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-season="autumn" data-title="丰收果酱礼盒">
+          <figure><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=700&q=70" alt="中文a区四季秋季好物丰收果酱礼盒，三罐不同颜色的手工果酱"></figure>
+          <div class="product-body">
+            <span class="season-label">秋 · 收</span>
+            <h3>丰收果酱礼盒</h3>
+            <p>无花果、梨与山楂三种风味，低糖慢熬。中文a区四季把它作为秋季伴手礼，搭配面包与热茶。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">45</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-season="winter" data-title="围炉手作陶杯">
+          <figure><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" alt="中文a区四季冬季好物围炉手作陶杯，桌面上冒着热气的陶瓷杯"></figure>
+          <div class="product-body">
+            <span class="season-label">冬 · 藏</span>
+            <h3>围炉手作陶杯</h3>
+            <p>厚壁保温，握感温润。中文a区四季冬季首选杯型，适合热可可、红茶与姜茶。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">♡ 喜欢 <span class="like-count">58</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前筛选下暂无季节好物，试试切换到「全部」。</p>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="news-band" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2 id="newsTitle">中文a区四季 · 近期资讯与观察</h2>
+        <p>关于季节、物候与生活方式的现场记录。中文a区四季编辑团队定期整理，供读者参考与讨论。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-11-28">2026.11.28</time>
+          <h3>冬藏计划启动，围炉主题月上线</h3>
+          <p>中文a区四季十二月主题定为「围炉」，将陆续发布热饮配方、暖光布置与冬季阅读清单，会员可提前预约线下体验。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-15">2026.11.15</time>
+          <h3>秋季果物报告：山楂与梨的丰收年</h3>
+          <p>走访三处果园后，中文a区四季整理出今年秋季果物的风味差异，并给出果酱与烘烤的搭配建议。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <h3>社区四季笔记精选第五辑发布</h3>
+          <p>本辑收录 24 篇读者投稿，主题从春茶复盘到冬日毛线，中文a区四季社区用真实记录补齐季节的细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员权益 + FAQ -->
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap split">
+      <div class="member-box">
+        <h2 id="memberTitle">加入中文a区四季会员</h2>
+        <p>会员围绕四季节奏设计权益，不制造焦虑，只在你需要的时候递上合适的东西。</p>
+        <ul>
+          <li>每季一份纸质季节指南，随包裹寄出。</li>
+          <li>季节限定选品优先购买与专属配色。</li>
+          <li>线下围炉、采茶、秋宴活动优先报名。</li>
+          <li>社区四季笔记投稿通道与编辑回信。</li>
+        </ul>
+        <button class="btn btn-primary" type="button" id="joinBtn" style="background:var(--amber);">了解入会方式</button>
+      </div>
+      <div id="faq">
+        <div class="sec-head" style="margin-bottom:1rem;">
+          <span class="kicker">FAQ</span>
+          <h2 style="font-size:1.35rem;">关于中文a区四季的常见问题</h2>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">中文a区四季的选品标准是什么？</button>
+          <div class="faq-a"><p>我们优先选择当季、小批量、工艺可追溯的产品，并标注适用季节与场景。所有上架商品都会经过编辑团队至少一个月的实际使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">季节好物会长期售卖吗？</button>
+          <div class="faq-a"><p>大部分为季节限定，售完即止。中文a区四季会在每年对应季节评估是否返场，返场信息会提前在资讯栏目公布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何向中文a区四季投稿四季笔记？</button>
+          <div class="faq-a"><p>会员可通过会员中心提交文字与图片，编辑会在两周内回复。入选笔记将收录进季度精选，并获得当季礼盒一份。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">会员权益可以转让或退款吗？</button>
+          <div class="faq-a"><p>会员权益与账户绑定，不可转让。未使用的会员服务可在开通后七日内申请退款，已寄出的季节指南按实际成本扣除。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="comments" aria-labelledby="commentsTitle" style="background:var(--mist);">
+    <div class="wrap">
+      <div class="comment-head">
+        <div>
+          <span class="kicker" style="color:var(--amber);font-size:.78rem;letter-spacing:.22em;font-weight:700;">社区</span>
+          <h2 id="commentsTitle" style="color:var(--pine-deep);font-size:1.5rem;margin-bottom:.2rem;">读者如何谈论中文a区四季</h2>
+          <p style="font-size:.9rem;color:var(--ink-soft);margin:0;">来自社区的四季笔记摘录，内容经编辑整理。</p>
+        </div>
+        <div style="display:flex;gap:.5rem;flex-wrap:wrap;">
+          <button class="mini-btn" type="button" id="copyBtn">复制本页链接</button>
+          <button class="mini-btn" type="button" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+      <div class="comment-list">
+        <article class="comment">
+          <div class="comment-head-row"><strong>林间笔记</strong><span>2026.11.22 · 冬藏</span></div>
+          <p>跟着中文a区四季过了一年，最大的变化是开始按季节整理衣柜和餐桌。围炉陶杯确实耐用，冬天捧在手里很安心。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head-row"><strong>三月茶事</strong><span>2026.10.09 · 秋收</span></div>
+          <p>秋宴那期内容很实用，果酱礼盒送人很体面。中文a区四季的选品介绍写得克制，没有夸张的形容词，读起来舒服。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head-row"><strong>长昼慢行</strong><span>2026.09.18 · 夏长</span></div>
+          <p>冷萃壶用了整个夏天，清洗方便。希望中文a区四季以后多做些季节限定的搭配组合，省去自己搭配的纠结。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>中文a区四季</div>
+        <p>中文a区四季，专注四季生活美学与季节限定体验。循四季之序，把日子过成可以回味的章节。</p>
+      </div>
+      <div>
+        <h4>四季专栏</h4>
+        <ul>
+          <li><a href="#seasons">春 · 生</a></li>
+          <li><a href="#seasons">夏 · 长</a></li>
+          <li><a href="#seasons">秋 · 收</a></li>
+          <li><a href="#seasons">冬 · 藏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#products">季节好物</a></li>
+          <li><a href="#news">四季资讯</a></li>
+          <li><a href="#member">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@zhonga-siji.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li><button class="mini-btn" type="button" id="reportBtn" style="background:transparent;color:#a9c4ba;border-color:rgba(255,255,255,.25);">内容举报反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中文a区四季 · 保留所有权利</span>
+      <span>本页内容为品牌展示示例，商品与活动信息以官方公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"><p></p></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ navLinks.classList.remove('open'); menuToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 搜索过滤（前端提示 + 滚动定位） */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){ showToast('请输入要搜索的季节关键词'); return; }
+    var cards = document.querySelectorAll('#productGrid .product-card');
+    var hit = 0;
+    cards.forEach(function(c){
+      var text = (c.getAttribute('data-title') || '') + c.textContent;
+      if(text.indexOf(q) > -1){ hit++; }
+    });
+    if(hit > 0){
+      showToast('找到 ' + hit + ' 款与「' + q + '」相关的季节好物');
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+    } else {
+      showToast('暂未找到「' + q + '」，可浏览四季全部好物');
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+
+  /* 季节筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var productCards = document.querySelectorAll('#productGrid .product-card');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var season = chip.getAttribute('data-season');
+      var shown = 0;
+      productCards.forEach(function(card){
+        var match = (season === 'all') || (card.getAttribute('data-season') === season);
+        card.style.display = match ? '' : 'none';
+        if(match){ shown++; }
+      });
+      emptyNote.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+        btn.innerHTML = '♡ 喜欢 <span class="like-count">' + (n - 1) + '</span>';
+      } else {
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ 已喜欢 <span class="like-count">' + (n + 1) + '</span>';
+        showToast('已记录你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入四季收藏夹');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      showToast('页面链接：' + url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('可复制页面链接，分享给同样喜欢四季的朋友');
+    }
+  });
+
+  /* 弹窗通用 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('中文a区四季 · 入会方式', '<p>会员按年订阅，包含四季纸质指南、限定选品优先购买与线下活动报名权。可在会员中心填写邮箱与姓名，我们会按季节发送入会说明。</p><p style="margin-top:1rem;"><input type="email" placeholder="你的邮箱" aria-label="邮箱"><button class="btn btn-primary" type="button" id="fakeJoin" style="background:var(--amber);width:100%;">提交入会意向</button></p>');
+    var fakeJoin = document.getElementById('fakeJoin');
+    if(fakeJoin){
+      fakeJoin.addEventListener('click', function(){
+        closeModal();
+        showToast('入会意向已记录，请留意季节邮件');
+      });
+    }
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容举报反馈', '<p>如发现页面内容与中文a区四季的规范不符，可在此反馈。我们会按季度整理并回复。</p><select aria-label="举报类型"><option>内容与季节不符</option><option>商品信息有误</option><option>其他问题</option></select><input type="text" placeholder="补充说明（选填）" aria-label="补充说明"><button class="btn btn-primary" type="button" id="fakeReport" style="background:var(--amber);width:100%;">提交反馈</button>');
+    var fakeReport = document.getElementById('fakeReport');
+    if(fakeReport){
+      fakeReport.addEventListener('click', function(){
+        closeModal();
+        showToast('反馈已提交，感谢你帮助中文a区四季改进');
+      });
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
